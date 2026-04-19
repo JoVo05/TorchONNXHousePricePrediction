@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Housing Price Predictor</title>
+</head>
+<body>
+    <h2>California Housing Price Prediction</h2>
+
+    <label>Enter 8 features:</label><br><br>
+
+    <input id="f1" placeholder="MedInc">
+    <input id="f2" placeholder="HouseAge">
+    <input id="f3" placeholder="AvgRooms">
+    <input id="f4" placeholder="AvgBedrms"><br><br>
+
+    <input id="f5" placeholder="Population">
+    <input id="f6" placeholder="AvgOccup">
+    <input id="f7" placeholder="Latitude">
+    <input id="f8" placeholder="Longitude"><br><br>
+
+    <button onclick="predict()">Predict</button>
+
+    <h3 id="result"></h3>
+
+    <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
